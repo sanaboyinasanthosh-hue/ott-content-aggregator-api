@@ -1,0 +1,5 @@
+[run]
+source = src
+concurrency = greenlet, thread
+omit =
+    src/core/config.py
